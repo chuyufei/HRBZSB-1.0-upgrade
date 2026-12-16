@@ -1,0 +1,80 @@
+#rankPanel { min-width: 0; }
+#rankForm {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) auto auto;
+  align-items: end;
+  gap: 12px;
+}
+#rankPanel button {
+  padding: 0 16px;
+  min-height: 42px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: white;
+  color: var(--green-dark);
+  font: inherit;
+  cursor: pointer;
+}
+#rankPanel button:hover { background: #ecfdf5; }
+#rankPanel button:disabled { opacity: .5; cursor: default; }
+#rankPanel #rankSearch { background: var(--green-dark); color: white; }
+#rankResults { margin-top: 18px; font-size: 14px; }
+#rankResults .rank-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  overflow-wrap: anywhere;
+}
+#rankPanel #rankCsv { flex: none; width: auto; padding: 0 10px; min-height: 36px; }
+#rankOutput { color: var(--muted); }
+#rankOutput table { width: 100%; min-width: 0; table-layout: fixed; font-variant-numeric: tabular-nums; }
+#rankOutput :is(th, td) {
+  position: static;
+  width: auto;
+  min-width: 0;
+  padding: 10px 4px;
+  text-align: center;
+  color: var(--text);
+  font-size: 14px;
+  border-bottom: 1px solid var(--border);
+}
+#rankOutput th, #rankOutput td:first-child { color: var(--green-dark); font-weight: 600; }
+#rankOutput th { background: #ecfdf5; }
+#rankPanel #rankMore { width: 100%; margin-top: 10px; }
+#rankResults p { color: var(--muted); font-size: 13px; line-height: 1.6; }
+@media (max-width: 760px) {
+  #rankForm { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  #rankForm label:last-of-type { grid-column: 1 / -1; }
+}
+
+/* Keep the score distribution tabular under the legacy mobile card rules. */
+html[data-layout='mobile'] #rankPanel :is(input, select, button, #rankCsv) { min-height: 44px; }
+html[data-layout='mobile'] #rankOutput table { display: table; border-collapse: collapse; }
+html[data-layout='mobile'] #rankOutput thead { display: table-header-group; }
+html[data-layout='mobile'] #rankOutput tbody { display: table-row-group; padding: 0; }
+html[data-layout='mobile'] #rankOutput tr {
+  display: table-row;
+  grid-template-columns: none;
+  width: auto;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+html[data-layout='mobile'] #rankOutput :is(th, td) {
+  display: table-cell;
+  position: static;
+  inset: auto;
+  z-index: auto;
+  box-shadow: none;
+  text-align: center;
+  vertical-align: middle;
+}
+html[data-layout='mobile'] #rankOutput :is(tr, th, td)::before,
+html[data-layout='mobile'] #rankOutput :is(tr, th, td)::after {
+  content: none;
+  display: none;
+}

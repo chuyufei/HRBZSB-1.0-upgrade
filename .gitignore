@@ -1,0 +1,6 @@
+/verification/
+/test-results/
+/site/screenshot-*.png
+/site/test-report.json
+__pycache__/
+*.py[cod]

@@ -1,0 +1,57 @@
+#booksPanel { min-width: 0; scroll-margin-top: 76px; }
+#booksPanel [hidden] { display: none; }
+#booksPanel :is(input, select, button) { min-height: 44px; }
+#booksPanel button {
+  width: auto;
+  padding: 0 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: white;
+  color: var(--green-dark);
+  font: inherit;
+  cursor: pointer;
+}
+#booksPanel button:hover { background: #eefaf7; }
+#booksPanel button:disabled { opacity: .5; cursor: default; }
+#booksPanel .books-switch {
+  display: flex;
+  gap: 4px;
+  background: #f0f5f6;
+  padding: 4px;
+  border-radius: 8px;
+  width: fit-content;
+  margin-bottom: 16px;
+}
+#booksPanel .books-switch button { background: transparent; border: 0; color: var(--muted); }
+#booksPanel button[aria-pressed=true], #booksPanel #booksSearch { color: white; background: var(--green-dark); }
+#booksPanel #booksBack { border: 0; padding: 0; margin-bottom: 6px; }
+#booksForm {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 3fr) auto auto;
+  align-items: end;
+  gap: 10px;
+}
+#booksForm:has([hidden]) { grid-template-columns: minmax(0, 1fr) minmax(0, 3fr) auto auto; }
+#booksPanel .books-tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 18px 0 10px;
+  font-size: 14px;
+}
+#booksCount { margin-right: auto; }
+#booksResults { overflow-wrap: anywhere; scroll-margin-top: 76px; }
+#booksResults article { padding: 18px 0; border-top: 1px solid var(--border); }
+#booksResults h3 { color: var(--green-dark); font-size: 17px; margin: 0 0 8px; }
+#booksResults small { display: block; color: var(--muted); font-size: 14px; margin-bottom: 4px; }
+#booksResults p { margin: 0 0 10px; font-size: 14px; color: var(--muted); line-height: 1.7; }
+#booksResults article div { white-space: pre-wrap; line-height: 1.85; color: var(--text); font-size: 16px; }
+@media (max-width: 760px) {
+  #booksForm, #booksForm:has([hidden]) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #booksForm label:last-of-type, #booksForm:has([hidden]) label { grid-column: 1 / -1; }
+  #booksPanel .books-switch { width: 100%; }
+  #booksPanel .books-switch button { flex: 1; padding: 0 4px; font-size: 14px; }
+  #booksCount { flex-basis: 100%; }
+  #booksPanel .books-tools button { flex: 1; padding: 0 6px; }
+}

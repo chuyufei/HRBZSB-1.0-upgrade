@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>黑龙江专升本数据查询</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./rank.css" />
+    <link rel="stylesheet" href="./books.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="黑龙江专升本数据查询">
+        <span class="brand-mark">黑</span>
+        <span>
+          <strong>黑龙江新东方专升本数据查询台</strong>
+          <small>一站式确定院校专业</small>
+        </span>
+      </a>
+      <nav class="topnav" aria-label="页面导航">
+        <a href="#query">数据查询</a>
+        <a href="#campus">校区地址</a>
+        <a href="#about">查询说明</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="workspace" id="query" aria-labelledby="page-title">
+        <aside class="brand-panel" aria-label="高分学员案例展示">
+          <div class="slider" data-slider role="region" aria-label="高分学员案例轮播" aria-roledescription="carousel">
+            <div class="poster-frame">
+            <div class="slide is-active">
+              <picture>
+                <source srcset="./assets/student-success-banner-01.webp" type="image/webp" />
+                <img src="./assets/student-success-banner-01.jpg" alt="新东方专升本学员高分喜报展示 01" width="1920" height="720" loading="eager" decoding="async" fetchpriority="high" />
+              </picture>
+            </div>
+            <div class="slide">
+              <picture>
+                <source srcset="./assets/student-success-banner-02.webp" type="image/webp" />
+                <img src="./assets/student-success-banner-02.jpg" alt="新东方专升本学员高分喜报展示 02" width="1920" height="720" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+            <div class="slide">
+              <picture>
+                <source srcset="./assets/student-success-banner-03.webp" type="image/webp" />
+                <img src="./assets/student-success-banner-03.jpg" alt="新东方专升本学员高分喜报展示 03" width="1920" height="720" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+            <div class="slide">
+              <picture>
+                <source srcset="./assets/student-success-banner-04.webp" type="image/webp" />
+                <img src="./assets/student-success-banner-04.jpg" alt="新东方专升本学员高分喜报展示 04" width="1920" height="720" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+            <div class="slide">
+              <picture>
+                <source srcset="./assets/student-success-banner-05.webp" type="image/webp" />
+                <img src="./assets/student-success-banner-05.jpg" alt="新东方专升本学员高分喜报展示 05" width="1920" height="720" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+            <div class="slide">
+              <picture>
+                <source srcset="./assets/student-success-banner-06.webp" type="image/webp" />
+                <img src="./assets/student-success-banner-06.jpg" alt="新东方专升本学员高分喜报展示 06" width="1920" height="720" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+            <div class="slide">
+              <picture>
+                <source srcset="./assets/student-success-banner-07.webp" type="image/webp" />
+                <img src="./assets/student-success-banner-07.jpg" alt="新东方专升本学员高分喜报展示 07" width="1920" height="720" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+            <div class="slide">
+              <picture>
+                <source srcset="./assets/student-success-banner-08.webp" type="image/webp" />
+                <img src="./assets/student-success-banner-08.jpg" alt="新东方专升本学员高分喜报展示 08" width="1920" height="720" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+            <div class="slide">
+              <picture>
+                <source srcset="./assets/student-success-banner-09.webp" type="image/webp" />
+                <img src="./assets/student-success-banner-09.jpg" alt="新东方专升本学员高分喜报展示 09" width="1920" height="720" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+            <div class="slide">
+              <picture>
+                <source srcset="./assets/student-success-banner-10.webp" type="image/webp" />
+                <img src="./assets/student-success-banner-10.jpg" alt="新东方专升本学员高分喜报展示 10" width="1920" height="720" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+            </div>
+            <div class="poster-controls">
+              <button class="slide-btn prev" type="button" aria-label="上一张">‹</button>
+              <div class="dots" aria-label="轮播分页"></div>
+              <button class="slide-btn next" type="button" aria-label="下一张">›</button>
+            </div>
+          </div>
+        </aside>
+
+        <div class="query-shell">
+          <div class="query-topline">
+            <div class="query-head">
+              <div>
+                <div class="eyebrow">2027 专业对照 · 2026 招生与一分一段</div>
+                <h1 id="page-title">查院校、专业与可报方向</h1>
+                <p class="lead">按院校、专业或类别查询历史招生方向，查看 2027 年专业对照、基础课与教材。</p>
+              </div>
+            </div>
+
+            <div class="stats-card">
+              <span>当前可查</span>
+              <strong id="recordCount">-</strong>
+              <p id="dataMeta">正在整理可报方向</p>
+            </div>
+          </div>
+
+          <p class="query-years">2026 年招生数据不代表 2027 年招生计划。历史分数、冲稳保推荐和交叉查询结果仅供参考。</p>
+          <div class="tabs" role="tablist" aria-label="查询功能">
+            <button class="tab is-active" data-tab="school" type="button">
+              <strong>院校查询</strong>
+              <span>按院校、专业、类别检索</span>
+            </button>
+            <button class="tab" data-tab="recommend" type="button">
+              <strong>冲稳保</strong>
+              <span>按分数参考定位梯度</span>
+            </button>
+            <button class="tab" data-tab="target" type="button">
+              <strong>目标专业</strong>
+              <span>从意向专业反查方向</span>
+            </button>
+            <button class="tab" data-tab="mapping" type="button">
+              <strong>专本对照</strong>
+              <span>看专科与本科类别关系</span>
+            </button>
+            <button class="tab" data-tab="ranks" type="button">
+              <strong>一分一段</strong>
+              <span>查 2026 年分数与累计人数</span>
+            </button>
+            <button class="tab" data-tab="books" type="button">
+              <strong>科目教材</strong>
+              <span>按类别查科目与教材</span>
+            </button>
+          </div>
+
+          <section class="panel is-active" data-panel="school">
+            <div class="form-grid">
+              <label>
+                <span>综合搜索</span>
+                <input id="schoolKeyword" type="search" placeholder="例如：软件技术 / 18 / 哈尔滨师范大学 / 管理学" autocomplete="off" />
+              </label>
+              <button class="mobile-filter-toggle" id="schoolFilterToggle" type="button" aria-expanded="false" aria-controls="schoolAdvancedFilters">
+                <span>筛选</span>
+                <strong id="schoolFilterSummary">全部城市 / 全部性质 / 2026 / 分数区间</strong>
+              </button>
+              <div class="mobile-filter-fields" id="schoolAdvancedFilters">
+                <label>
+                  <span>城市</span>
+                  <select id="schoolCity"></select>
+                </label>
+                <label>
+                  <span>办学性质</span>
+                  <select id="schoolType"></select>
+                </label>
+                <label>
+                  <span>分数年份</span>
+                  <select id="schoolYear">
+                    <option value="2026">2026</option>
+                    <option value="2025">2025</option>
+                    <option value="2024">2024</option>
+                  </select>
+                </label>
+                <label>
+                  <span>分数区间</span>
+                  <div class="range-fields">
+                    <input id="scoreMin" inputmode="numeric" placeholder="最低" />
+                    <input id="scoreMax" inputmode="numeric" placeholder="最高" />
+                  </div>
+                </label>
+              </div>
+            </div>
+            <div class="actions">
+              <button class="primary-btn" id="schoolSearchBtn" type="button">查询数据</button>
+              <button class="ghost-btn" id="schoolResetBtn" type="button">重置</button>
+            </div>
+          </section>
+
+          <section class="panel" data-panel="recommend">
+            <div class="form-grid">
+              <label>
+                <span>我的总分</span>
+                <input id="myScore" inputmode="decimal" placeholder="例如：260" />
+              </label>
+              <label>
+                <span>目标本科专业</span>
+                <input id="recommendMajor" type="search" placeholder="例如：计算机科学与技术" autocomplete="off" />
+              </label>
+              <label>
+                <span>城市</span>
+                <select id="recommendCity"></select>
+              </label>
+              <label>
+                <span>办学性质</span>
+                <select id="recommendType"></select>
+              </label>
+            </div>
+            <div class="actions">
+              <button class="primary-btn" id="recommendBtn" type="button">生成冲稳保</button>
+            </div>
+          </section>
+
+          <section class="panel" data-panel="target">
+            <div class="form-grid target-grid">
+              <label>
+                <span>目标本科专业</span>
+                <input id="targetMajor" type="search" placeholder="例如：护理学 / 财务管理" autocomplete="off" />
+              </label>
+              <button class="primary-btn align-end" id="targetBtn" type="button">计算目标分</button>
+            </div>
+          </section>
+
+          <section class="panel" data-panel="mapping">
+            <div class="form-grid target-grid">
+              <label>
+                <span>专科专业 / 类别关键词</span>
+                <input id="mappingMajor" type="search" placeholder="例如：计算机 / 财务管理 / 高等数学" autocomplete="off" />
+              </label>
+              <button class="primary-btn align-end" id="mappingBtn" type="button">查看可报线索</button>
+            </div>
+            <div class="empty-inline mapping-note">
+              <strong>支持专科专业、类别代码和本科方向联查</strong>
+              <p>输入专科专业或类别关键词，先查 2027 年对接类别和基础课，再参考对应类别的 2026 年招生院校、专业和近年分数。</p>
+            </div>
+            <div id="mappingResult"></div>
+          </section>
+          <section class="panel" data-panel="ranks" id="rankPanel"></section>
+          <section class="panel" data-panel="books" id="booksPanel"></section>
+
+        </div>
+      </section>
+
+      <section class="results-section" aria-live="polite">
+        <div id="categoryContext" hidden></div>
+        <div class="section-head">
+          <div>
+            <h2 id="resultTitle">院校与专业结果</h2>
+            <p id="resultSubtitle">按院校汇总展示可报方向，并对比近三年分数。</p>
+          </div>
+          <div class="result-toolbar" id="resultToolbar" hidden>
+            <span class="result-count" id="resultCount">0 条</span>
+            <label class="result-switch" for="resultGroupToggle">
+              <input id="resultGroupToggle" type="checkbox" checked />
+              <span aria-hidden="true"></span>
+              按院校汇总
+            </label>
+            <label class="result-sort" id="resultSortWrap" for="resultSortSelect" hidden>
+              <span>排序</span>
+              <select id="resultSortSelect">
+                <option value="score_2026_desc">2026分数 从高到低</option>
+                <option value="score_2026_asc">2026分数 从低到高</option>
+                <option value="score_2025_desc">2025分数 从高到低</option>
+                <option value="score_2024_desc">2024分数 从高到低</option>
+              </select>
+            </label>
+          </div>
+        </div>
+        <div id="resultArea"></div>
+      </section>
+
+      <section class="campus-photo-section" id="campusPhotos" aria-labelledby="campusPhotosTitle">
+        <div class="campus-photo-head">
+          <div>
+            <h2 id="campusPhotosTitle">校区相册</h2>
+            <p>舒适环境助力高效备考</p>
+          </div>
+          <a class="campus-photo-address-link" href="#campus">查看校区地址 <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="campus-photo-grid" aria-label="三个校区相册">
+          <article class="campus-photo-card">
+            <button class="campus-photo-cover" type="button" data-campus-photo-index="0" aria-label="查看集训营相册">
+              <picture>
+                <source media="(min-width: 768px)" srcset="./assets/campus/training-library-480.webp 480w, ./assets/campus/training-library-960.webp 960w" sizes="(max-width: 1100px) 45vw, 30vw">
+                <img src="./assets/campus/training-library-480.webp" alt="集训营图书馆" width="480" height="300" loading="lazy" decoding="async">
+              </picture>
+              <span class="campus-photo-cover-label">查看相册 <span aria-hidden="true">↗</span></span>
+            </button>
+            <div class="campus-photo-card-copy">
+              <div>
+                <h3>集训营</h3>
+                <p>学习空间、宿舍与运动设施</p>
+              </div>
+              <span>5 张</span>
+            </div>
+          </article>
+
+          <article class="campus-photo-card">
+            <button class="campus-photo-cover" type="button" data-campus-photo-index="5" aria-label="查看学府校区相册">
+              <picture>
+                <source media="(min-width: 768px)" srcset="./assets/campus/xuefu-exterior-480.webp 480w, ./assets/campus/xuefu-exterior-960.webp 960w" sizes="(max-width: 1100px) 45vw, 30vw">
+                <img src="./assets/campus/xuefu-exterior-480.webp" alt="学府校区门脸" width="480" height="300" loading="lazy" decoding="async">
+              </picture>
+              <span class="campus-photo-cover-label">查看相册 <span aria-hidden="true">↗</span></span>
+            </button>
+            <div class="campus-photo-card-copy">
+              <div>
+                <h3>学府校区</h3>
+                <p>教室、前台与日常学习动线</p>
+              </div>
+              <span>5 张</span>
+            </div>
+          </article>
+
+          <article class="campus-photo-card">
+            <button class="campus-photo-cover" type="button" data-campus-photo-index="10" aria-label="查看江北校区相册">
+              <picture>
+                <source media="(min-width: 768px)" srcset="./assets/campus/jiangbei-environment-480.webp 480w, ./assets/campus/jiangbei-environment-960.webp 960w" sizes="(max-width: 1100px) 45vw, 30vw">
+                <img src="./assets/campus/jiangbei-environment-480.webp" alt="江北校区环境" width="480" height="300" loading="lazy" decoding="async">
+              </picture>
+              <span class="campus-photo-cover-label">查看相册 <span aria-hidden="true">↗</span></span>
+            </button>
+            <div class="campus-photo-card-copy">
+              <div>
+                <h3>江北校区</h3>
+                <p>前台、公共空间与校区环境</p>
+              </div>
+              <span>2 张</span>
+            </div>
+          </article>
+        </div>
+
+        <article class="campus-photo-album">
+          <button class="campus-photo-album-hero" type="button" data-campus-photo-index="0" aria-label="打开校区相册">
+            <picture>
+              <source media="(max-width: 767px)" srcset="./assets/campus/training-library-480.webp 480w, ./assets/campus/training-library-960.webp 960w" sizes="calc(100vw - 48px)">
+              <img src="./assets/campus/training-library-960.webp" alt="集训营图书馆" width="960" height="600" loading="lazy" decoding="async">
+            </picture>
+            <span class="campus-photo-album-hero-copy"><strong>校区环境相册</strong><span>图书馆、教室、宿舍和公共空间，一次看完</span></span>
+          </button>
+          <div class="campus-photo-album-thumbs">
+            <button type="button" data-campus-photo-index="1" aria-label="查看集训营宿舍相册"><img src="./assets/campus/training-dorm-480.webp" alt="集训营宿舍" width="480" height="300" loading="lazy" decoding="async"></button>
+            <button type="button" data-campus-photo-index="5" aria-label="查看学府校区相册"><img src="./assets/campus/xuefu-exterior-480.webp" alt="学府校区门脸" width="480" height="300" loading="lazy" decoding="async"></button>
+            <button type="button" data-campus-photo-index="10" aria-label="查看江北校区相册"><img src="./assets/campus/jiangbei-environment-480.webp" alt="江北校区环境" width="480" height="300" loading="lazy" decoding="async"></button>
+            <button class="campus-photo-album-more" type="button" data-campus-photo-index="0" aria-label="打开全部校区相册">+9</button>
+          </div>
+        </article>
+      </section>
+
+      <section class="campus-section" id="campus">
+        <div class="section-head">
+          <div>
+            <h2>校区地址</h2>
+            <p>打开地图或路线导航，选择离你更近的校区。</p>
+          </div>
+        </div>
+        <div class="campus-grid" id="campusGrid"></div>
+      </section>
+
+      <dialog class="campus-gallery-dialog" id="campusGalleryDialog" aria-labelledby="campusGalleryTitle">
+        <div class="campus-gallery-shell">
+          <div class="campus-gallery-toolbar">
+            <div>
+              <p class="eyebrow">校区环境相册</p>
+              <h2 id="campusGalleryTitle">校区相册</h2>
+              <p id="campusGalleryCount">1 / 12</p>
+            </div>
+            <button class="campus-gallery-close" type="button" data-campus-gallery-close aria-label="关闭相册">×</button>
+          </div>
+          <div class="campus-gallery-stage">
+            <button class="campus-gallery-nav" type="button" data-campus-gallery-prev aria-label="上一张">‹</button>
+            <img id="campusGalleryImage" alt="" width="1600" height="1000" decoding="async">
+            <button class="campus-gallery-nav" type="button" data-campus-gallery-next aria-label="下一张">›</button>
+          </div>
+          <p class="campus-gallery-caption" id="campusGalleryCaption"></p>
+        </div>
+      </dialog>
+
+      <section class="about-section" id="about">
+        <h2>查询说明</h2>
+        <p>可以按本科院校、本科专业、专科专业、专业类别代码、基础课、城市和办学性质组合查询。结果先按院校汇总，再展开可报专业方向，便于横向比较。</p>
+        <p>专本对照按 2027 年专业对接关系和基础课查询。实际同招以 2026 年招生记录为准。基础课相同不代表可以跨类别报考。</p>
+        <p>目标专业反查、冲稳保推荐和跨年交叉查询仅供参考。2026 年招生计划和历年录取分数不代表 2027 年招生或录取承诺。</p>
+        <p>一分一段按 2026 年普通类型、特殊类型分别查询。累计人数指同一类型、同一类别中达到该分数及以上的人数。</p>
+        <p>科目教材按专业类别查询。院校查询和专本对照结果中的“查看教材”可直接打开对应类别的教材信息。</p>
+      </section>
+    </main>
+
+    <script src="./data.js"></script>
+    <script src="./app.js"></script>
+    <script src="./ranks-2026.js"></script>
+    <script src="./rank.js"></script>
+    <script src="./books.js"></script>
+  </body>
+</html>
